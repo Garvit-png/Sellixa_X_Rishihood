@@ -3,7 +3,7 @@ import './App.css'
 function App() {
   return (
     <div className="container">
-      <h1 className="glowing-text">Under Construction</h1>
+      <h1 className="glowing-text">under construction</h1>
     </div>
   )
 }
